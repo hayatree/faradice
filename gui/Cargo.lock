@@ -816,14 +816,14 @@ dependencies = [
 
 [[package]]
 name = "faradice-core"
-version = "0.1.0"
+version = "0.2.0"
 dependencies = [
  "thiserror 2.0.21",
 ]
 
 [[package]]
 name = "faradice-engine"
-version = "0.1.0"
+version = "0.2.0"
 dependencies = [
  "faradice-core",
  "faradice-frw",
@@ -839,7 +839,7 @@ dependencies = [
 
 [[package]]
 name = "faradice-frw"
-version = "0.1.0"
+version = "0.2.0"
 dependencies = [
  "faradice-core",
  "faradice-geom",
@@ -849,7 +849,7 @@ dependencies = [
 
 [[package]]
 name = "faradice-gds"
-version = "0.1.0"
+version = "0.2.0"
 dependencies = [
  "faradice-core",
  "faradice-geom",
@@ -860,7 +860,7 @@ dependencies = [
 
 [[package]]
 name = "faradice-geom"
-version = "0.1.0"
+version = "0.2.0"
 dependencies = [
  "faradice-core",
  "thiserror 2.0.21",
@@ -868,7 +868,7 @@ dependencies = [
 
 [[package]]
 name = "faradice-gpu"
-version = "0.1.0"
+version = "0.2.0"
 dependencies = [
  "bytemuck",
  "faradice-core",
@@ -881,7 +881,7 @@ dependencies = [
 
 [[package]]
 name = "faradice-gui"
-version = "0.1.0"
+version = "0.2.0"
 dependencies = [
  "bytemuck",
  "faradice-core",
@@ -895,7 +895,7 @@ dependencies = [
 
 [[package]]
 name = "faradice-io"
-version = "0.1.0"
+version = "0.2.0"
 dependencies = [
  "faradice-core",
  "faradice-frw",
